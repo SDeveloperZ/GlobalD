@@ -22,6 +22,9 @@ import {
   Building2,
   Check,
   Gift,
+  Users,
+  Clock3,
+  Percent,
   Receipt,
   Truck,
 } from "lucide-react";
@@ -354,6 +357,46 @@ export default function Home() {
             >
               <Gift className="size-4" aria-hidden /> Quiero mi tarjeta
             </a>
+          </div>
+        </div>
+      </section>
+
+      {/* PROMO GRUPAL */}
+      <section id="promo-grupal" className="scroll-mt-20 px-4 py-12 sm:px-6">
+        <div className="relative mx-auto max-w-6xl overflow-hidden rounded-3xl border border-brand/40 bg-gradient-to-br from-brand/25 via-[#101826] to-[#0a0a0c] p-8 sm:p-12">
+          <div className="pointer-events-none absolute -top-16 -right-10 font-display text-[180px] leading-none font-extrabold text-white/[0.04] sm:text-[260px]" aria-hidden>
+            20%
+          </div>
+          <div className="relative grid items-center gap-10 lg:grid-cols-[1.2fr_1fr]">
+            <div>
+              <p className="mb-3 text-xs font-semibold tracking-[0.3em] text-brand uppercase">Promo grupal</p>
+              <h2 className="font-display text-3xl font-bold tracking-tight text-balance sm:text-4xl">Venís con amigos, pagan 20% menos</h2>
+              <p className="mt-4 max-w-xl text-pretty text-muted">
+                Si se juntan 4 o 5 personas y reservan para el mismo día, les hacemos un 20% de descuento sobre el total y les damos prioridad para lavar los autos de corrido, uno atrás del otro.
+              </p>
+              <a
+                href={waLink("Hola Global D! Somos un grupo de 4/5 personas y queremos reservar el mismo día con la promo grupal del 20%.")}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-8 inline-flex items-center gap-2 rounded-full bg-brand px-6 py-3 text-sm font-semibold text-white transition hover:bg-brand-strong"
+              >
+                <Users className="size-4" aria-hidden /> Reservar en grupo
+              </a>
+            </div>
+            <ul className="grid gap-3 text-sm">
+              {[
+                { icon: Users, t: "Grupo de 4 o 5 personas" },
+                { icon: Percent, t: "20% de descuento sobre el total" },
+                { icon: Clock3, t: "Prioridad en horario de corrido" },
+              ].map(({ icon: Icon, t }) => (
+                <li key={t} className="flex items-center gap-3 rounded-2xl border border-line bg-background/60 px-5 py-4 backdrop-blur">
+                  <span className="grid size-10 shrink-0 place-items-center rounded-xl bg-brand/15 text-brand">
+                    <Icon className="size-5" aria-hidden />
+                  </span>
+                  <span className="font-semibold">{t}</span>
+                </li>
+              ))}
+            </ul>
           </div>
         </div>
       </section>
