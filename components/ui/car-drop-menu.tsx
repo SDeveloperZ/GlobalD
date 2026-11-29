@@ -1429,7 +1429,7 @@ function buildMoto(color: string, mats: Mats) {
 /*                                   Stage                                    */
 /* -------------------------------------------------------------------------- */
 
-const STAGE = "#ecebe7";
+const STAGE = "#232831";
 const ELEV = (30 * Math.PI) / 180;
 const TARGET = new THREE.Vector3(0, 0.8, 0);
 
@@ -1552,7 +1552,7 @@ function createStage(canvas: HTMLCanvasElement): Ctx {
   sun.shadow.normalBias = 0.02;
   scene.add(sun);
 
-  const floor = new THREE.Mesh(new THREE.PlaneGeometry(40, 40), new THREE.ShadowMaterial({ opacity: 0.16 }));
+  const floor = new THREE.Mesh(new THREE.PlaneGeometry(40, 40), new THREE.ShadowMaterial({ opacity: 0.38 }));
   floor.rotation.x = -Math.PI / 2;
   floor.receiveShadow = true;
   scene.add(floor);
@@ -1746,7 +1746,7 @@ export function CarDropMenu({
   return (
     <div
       className={cn(
-        "relative grid w-full items-center gap-5 rounded-[32px] bg-[#dfddd7] p-4 text-[#1c1c1e] sm:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)] sm:gap-10 sm:p-10",
+        "relative grid w-full items-center gap-5 rounded-[32px] bg-[#131317] p-4 text-white ring-1 ring-white/[0.08] sm:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)] sm:gap-10 sm:p-10",
         className,
       )}
     >
@@ -1771,12 +1771,12 @@ export function CarDropMenu({
               onPointerEnter={(e) => e.pointerType === "mouse" && select(it.id)}
               onFocus={() => select(it.id)}
               onClick={() => select(it.id)}
-              className="group relative rounded-2xl px-3.5 py-3 text-left outline-none transition-colors focus-visible:ring-2 focus-visible:ring-[#1c1c1e]/40 sm:px-6 sm:py-4"
+              className="group relative rounded-2xl px-3.5 py-3 text-left outline-none transition-colors focus-visible:ring-2 focus-visible:ring-[#3a8fdb]/60 sm:px-6 sm:py-4"
             >
               {active && (
                 <motion.span
                   layoutId={`${uid}-active`}
-                  className="absolute inset-0 rounded-2xl bg-[#f4f3ef] ring-1 ring-black/[0.06]"
+                  className="absolute inset-0 rounded-2xl bg-white/[0.07] ring-1 ring-[#3a8fdb]/50"
                   transition={reduce ? { duration: 0 } : { type: "spring", stiffness: 420, damping: 34 }}
                 />
               )}
@@ -1784,7 +1784,7 @@ export function CarDropMenu({
                 <span
                   className={cn(
                     "truncate text-[19px] leading-tight font-medium tracking-[-0.025em] transition-colors duration-300 sm:text-[34px] sm:leading-[1.1]",
-                    active ? "text-[#1c1c1e]" : "text-[#1c1c1e]/45 group-hover:text-[#1c1c1e]/70",
+                    active ? "text-white" : "text-white/45 group-hover:text-white/75",
                   )}
                 >
                   {it.name}
@@ -1793,7 +1793,7 @@ export function CarDropMenu({
                   <span
                     className={cn(
                       "mt-0.5 truncate text-[11.5px] tracking-tight transition-colors duration-300 sm:mt-1 sm:text-[13px]",
-                      active ? "text-[#5c5a55]" : "text-[#5c5a55]/60",
+                      active ? "text-[#5aa6ec]" : "text-white/40",
                     )}
                   >
                     {it.subtitle}
@@ -1803,7 +1803,7 @@ export function CarDropMenu({
                   <span
                     className={cn(
                       "mt-1 text-[10.5px] leading-snug tracking-tight transition-colors duration-300 sm:text-[12px]",
-                      active ? "text-[#5c5a55]" : "text-[#5c5a55]/50",
+                      active ? "text-white/70" : "text-white/35",
                     )}
                   >
                     {it.examples}
@@ -1815,7 +1815,7 @@ export function CarDropMenu({
         })}
       </div>
 
-      <div className="relative aspect-[9/10] w-full overflow-hidden rounded-[26px] bg-[#ecebe7] ring-1 ring-black/[0.05]">
+      <div className="relative aspect-[9/10] w-full overflow-hidden rounded-[26px] bg-[#232831] ring-1 ring-white/[0.06]">
         <canvas ref={canvas} className="absolute inset-0 h-full w-full" aria-hidden="true" />
         <p aria-live="polite" className="sr-only">
           {selected ? `${selected.name}: ${selected.description ?? selected.subtitle ?? ""}` : ""}
