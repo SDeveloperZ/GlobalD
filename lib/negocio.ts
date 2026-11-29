@@ -28,6 +28,8 @@ export const PRECIOS = {
   camioneta: "$19.000",
   utilitario: "$19.000",
   altaGama: "$25.000",
+  /** Limpieza de interior completo (flyer, nov-2026). */
+  interior: "$80.000",
 };
 
 /** Link de WhatsApp con un mensaje ya escrito. */

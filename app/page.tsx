@@ -52,9 +52,9 @@ const antesDespues: ParAntesDespues[] = [
 ];
 
 const servicios = [
-  { icon: Droplets, titulo: "Lavado", texto: "Exterior completo con hidrolavadora, shampoo y secado a mano." },
+  { icon: Droplets, titulo: "Lavado", texto: "Exterior completo con hidrolavadora, shampoo y secado a mano.", precio: `Desde ${PRECIOS.moto}` },
   { icon: Sofa, titulo: "Limpieza de tapizados", texto: "Limpieza de asientos, alfombras y techo. El interior como nuevo." },
-  { icon: SprayCan, titulo: "Limpieza de interiores", texto: "Aspirado, tablero, paneles y vidrios por dentro. Subís a un auto que se siente nuevo." },
+  { icon: SprayCan, titulo: "Limpieza de interiores", texto: "Interior completo: tapizados, paneles, torpedo e instrumental. Subís a un auto que se siente nuevo.", precio: PRECIOS.interior },
   { icon: Sparkles, titulo: "Encerado", texto: "Brillo y protección para la pintura, que dura más limpia." },
 ];
 
@@ -195,13 +195,14 @@ export default function Home() {
           text="Somos un centro integral de cuidado automotriz donde la calidad, los productos y la atención marcan la diferencia."
         />
         <div className="mx-auto grid max-w-6xl gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          {servicios.map(({ icon: Icon, titulo, texto }) => (
+          {servicios.map(({ icon: Icon, titulo, texto, precio }: { icon: typeof Sofa; titulo: string; texto: string; precio?: string }) => (
             <article key={titulo} className="rounded-2xl border border-line bg-card p-6 transition hover:border-brand/40">
               <span className="mb-5 grid size-11 place-items-center rounded-xl bg-brand/15 text-brand">
                 <Icon className="size-5" aria-hidden />
               </span>
               <h3 className="font-display text-lg font-bold">{titulo}</h3>
               <p className="mt-2 text-sm leading-relaxed text-muted">{texto}</p>
+              {precio && <p className="mt-4 font-display text-xl font-bold text-brand">{precio}</p>}
             </article>
           ))}
         </div>
@@ -216,7 +217,7 @@ export default function Home() {
         />
         <PriceMenu />
         <p className="mx-auto mt-6 max-w-5xl text-center text-xs text-muted">
-          Precios del lavado según el vehículo. Limpieza de interiores, tapizados y encerado se cotizan aparte. Consultá las promos de fin de semana por WhatsApp.
+          Precios del lavado según el vehículo. Limpieza de interior completo: {PRECIOS.interior}. Tapizados sueltos y encerado se cotizan aparte. Consultá las promos de fin de semana por WhatsApp.
         </p>
       </section>
 
