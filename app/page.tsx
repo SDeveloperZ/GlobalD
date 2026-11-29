@@ -54,7 +54,7 @@ const antesDespues: ParAntesDespues[] = [
 const servicios = [
   { icon: Droplets, titulo: "Lavado", texto: "Exterior completo con hidrolavadora, shampoo y secado a mano.", precio: `Desde ${PRECIOS.moto}` },
   { icon: Sofa, titulo: "Limpieza de tapizados", texto: "Limpieza de asientos, alfombras y techo. El interior como nuevo." },
-  { icon: SprayCan, titulo: "Limpieza de interiores", texto: "Interior completo: tapizados, paneles, torpedo e instrumental. Subís a un auto que se siente nuevo.", precio: PRECIOS.interior },
+  { icon: SprayCan, titulo: "Limpieza de interiores", texto: "Interior completo: tapizados, paneles, torpedo e instrumental. Subís a un auto que se siente nuevo." },
   { icon: Sparkles, titulo: "Encerado", texto: "Brillo y protección para la pintura, que dura más limpia." },
 ];
 
@@ -217,7 +217,7 @@ export default function Home() {
         />
         <PriceMenu />
         <p className="mx-auto mt-6 max-w-5xl text-center text-xs text-muted">
-          Precios del lavado según el vehículo. Limpieza de interior completo: {PRECIOS.interior}. Tapizados sueltos y encerado se cotizan aparte. Consultá las promos de fin de semana por WhatsApp.
+          Precios del lavado según el vehículo. Limpieza de interiores, tapizados y encerado se cotizan aparte. Consultá las promos de fin de semana por WhatsApp.
         </p>
       </section>
 
