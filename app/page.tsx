@@ -39,6 +39,10 @@ const autosLavados: CardItem[] = [
   { id: 10, url: "fotos/sm-lavadero-0046.jpg", title: "Ingreso al lavadero" },
   { id: 11, url: "fotos/sm-d-cross-limpia.jpg", title: "Toyota Corolla Cross lista para entregar" },
   { id: 12, url: "fotos/sm-d-frente-local.jpg", title: "El frente de Global D" },
+  { id: 13, url: "fotos/sm-ig-ranger.jpg", title: "Ford Ranger blanca recién lavada" },
+  { id: 14, url: "fotos/sm-ig-cronos.jpg", title: "Fiat Cronos con brillo de salida" },
+  { id: 15, url: "fotos/sm-ig-208.jpg", title: "Peugeot 208 lista para entregar" },
+  { id: 16, url: "fotos/sm-ig-smart.jpg", title: "Smart Fortwo impecable" },
 ];
 
 const antesDespues: ParAntesDespues[] = [
