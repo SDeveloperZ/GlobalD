@@ -8,7 +8,7 @@ const body = Inter({ subsets: ["latin"], variable: "--font-body" });
 export const metadata: Metadata = {
   title: "Global D Car Wash | Lavadero y buffet en Cruce Varela",
   description:
-    "Lavadero de autos y buffet en José Arenales 1645, Cruce Varela, Florencio Varela. Lavado, tapizados, motor y encerado. Abierto todos los días.",
+    "Lavadero de autos y buffet en José Arenales 1645, Cruce Varela, Florencio Varela. Lavado, limpieza de interiores, tapizados y encerado. Abierto todos los días.",
   icons: { icon: "favicon.ico" },
 };
 

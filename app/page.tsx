@@ -6,7 +6,7 @@ import { NEGOCIO, PRECIOS, RESEÑA_GOOGLE, waLink } from "@/lib/negocio";
 import {
   Droplets,
   Sofa,
-  Cog,
+  SprayCan,
   Sparkles,
   Coffee,
   MapPin,
@@ -53,8 +53,8 @@ const antesDespues: ParAntesDespues[] = [
 
 const servicios = [
   { icon: Droplets, titulo: "Lavado", texto: "Exterior completo con hidrolavadora, shampoo y secado a mano." },
-  { icon: Sofa, titulo: "Tapizados", texto: "Limpieza de asientos, alfombras y techo. El interior como nuevo." },
-  { icon: Cog, titulo: "Motor", texto: "Lavado de motor con productos que cuidan las piezas." },
+  { icon: Sofa, titulo: "Limpieza de tapizados", texto: "Limpieza de asientos, alfombras y techo. El interior como nuevo." },
+  { icon: SprayCan, titulo: "Limpieza de interiores", texto: "Aspirado, tablero, paneles y vidrios por dentro. Subís a un auto que se siente nuevo." },
   { icon: Sparkles, titulo: "Encerado", texto: "Brillo y protección para la pintura, que dura más limpia." },
 ];
 
@@ -141,7 +141,7 @@ export default function Home() {
             Tu auto impecable. Vos, con un café.
           </p>
           <p className="mt-4 max-w-xl text-pretty text-muted">
-            Lavadero y buffet abierto todos los días. Lavado, tapizados, motor y encerado mientras esperás tranquilo en nuestro espacio.
+            Lavadero y buffet abierto todos los días. Lavado, limpieza de interiores, tapizados y encerado mientras esperás tranquilo en nuestro espacio.
           </p>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
             <a
@@ -216,7 +216,7 @@ export default function Home() {
         />
         <PriceMenu />
         <p className="mx-auto mt-6 max-w-5xl text-center text-xs text-muted">
-          Precios del lavado según el vehículo. Tapizados, motor y encerado se cotizan aparte. Consultá las promos de fin de semana por WhatsApp.
+          Precios del lavado según el vehículo. Limpieza de interiores, tapizados y encerado se cotizan aparte. Consultá las promos de fin de semana por WhatsApp.
         </p>
       </section>
 
@@ -278,7 +278,7 @@ export default function Home() {
           {[
             { id: "basico", nombre: "Básico", desc: "Para el que usa el auto todos los días.", items: ["2 lavados completos por mes", "Turno prioritario", "Aviso por WhatsApp"] },
             { id: "plus", nombre: "Plus", desc: "El más elegido.", items: ["4 lavados completos por mes", "1 encerado por mes", "Un café de regalo en cada visita"], destacado: true },
-            { id: "full", nombre: "Full", desc: "Para dejarlo como nuevo.", items: ["4 lavados completos por mes", "Tapizados y motor 1 vez por mes", "Encerado mensual"] },
+            { id: "full", nombre: "Full", desc: "Para dejarlo como nuevo.", items: ["4 lavados completos por mes", "Interior y tapizados 1 vez por mes", "Encerado mensual"] },
           ].map((p) => (
             <article
               key={p.id}

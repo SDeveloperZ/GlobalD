@@ -5,7 +5,7 @@ import { CalendarCheck, MessageCircle } from "lucide-react";
 import { waLink } from "@/lib/negocio";
 
 const VEHICULOS = ["Auto", "Moto", "Camioneta", "Utilitario", "Alta gama (Hilux, Ranger, Amarok…)"];
-const SERVICIOS = ["Lavado completo", "Lavado + tapizados", "Lavado + motor", "Lavado + encerado", "Full (todo)"];
+const SERVICIOS = ["Lavado completo", "Lavado + tapizados", "Lavado + limpieza de interiores", "Lavado + encerado", "Full (todo)"];
 
 // Turnos cada 30 minutos de 9:00 a 17:00 (cierra 18:00).
 const HORAS = Array.from({ length: 17 }, (_, i) => {
